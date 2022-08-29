@@ -67,3 +67,31 @@
   * When I'm on the `/buzzes`, `/buzzes/:id`, or `/users/:id/buzzes` pages:
     * I can click "Delete" to permanently delete a Buzz I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Comments
+
+### Create Comments
+
+* As a logged in user, I want to be able to post new comments.
+  * When I'm on the `/buzzes`, `/buzzes/:id`, or `/users/:id/buzzes` pages:
+    * I can write and submit a new comment.
+      * So that I can share my thoughts and memes with my friends.
+
+### Viewing Comments
+
+* As a logged in _or_ logged out user, I want to be able to view a specific Buzz and its associated comments.
+  * When I'm on the `/buzzes/:id` page:
+    * I can view the content of the Buzz, as well as the associated comments and likes.
+      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
+
+### Updating Comments
+
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
+    * I can click "Edit" to make permanent changes to comments I have posted.
+      * So that I can fix any errors I make in my comments.
+
+### Deleting Comments
+
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment anywhere that comment appears.
+    * I can click "Delete" to permanently delete a comment I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
