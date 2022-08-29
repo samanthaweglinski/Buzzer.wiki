@@ -100,3 +100,6 @@
 
 * As a logged in user, I want to be able to like a Buzz.
 * As a logged in user, I want to be able to unlike, or remove, my like from a Buzz.
+
+## Followers (Bonus)
+* As a logged in user, I want to be able to follow and unfollow users. 
