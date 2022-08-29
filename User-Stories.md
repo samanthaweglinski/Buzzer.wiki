@@ -95,3 +95,8 @@
 * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment anywhere that comment appears.
     * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Likes (Bonus)
+
+* As a logged in user, I want to be able to like a Buzz.
+* As a logged in user, I want to be able to unlike, or remove, my like from a Buzz.
