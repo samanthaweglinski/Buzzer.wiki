@@ -107,7 +107,7 @@
 ### Viewing Profile Page
 
 * As a logged in user, I want to be able to view my buzzes and personal information.
-* As a logged in user, I can also view other users' buzzes on their profile page. 
+* As a logged in user, I can also view other users' profile pages. 
 
 ### Updating Profile Page
 
