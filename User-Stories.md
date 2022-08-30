@@ -107,10 +107,11 @@
 ### Viewing Profile Page
 
 * As a logged in user, I want to be able to view my buzzes and personal information.
+* As a logged in user, I can also view other users' buzzes on their profile page. 
 
 ### Updating Profile Page
 
-* As a logged in user, I want to be able to edit my user info by clicking an Edit button on the Profile Page.
+* As a logged in user, I want to be able to edit my user info by clicking an Edit button on the profile page.
     * I can click "Edit" to make permanent changes to my personal information.
       * So that I can update my user info as my life changes.
 
