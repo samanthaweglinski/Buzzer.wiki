@@ -29,9 +29,11 @@
 
 ### Demo User
 - As a user without an account, I want to be able to quickly log-in as a demo user.
- - When I click on "Demo User":
-  - I would like to be logged into the website with a demo username and password.
-    - So I can access the site's functionalities without creating an account.
+  - When I click on "Demo User":
+    - I would like to be logged into the website with a demo username and password.
+      - So I can access the site's functionalities without creating an account.
+
+
 
 ## Buzzes
 
@@ -96,10 +98,43 @@
     * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-## Likes (Bonus)
+## Profile Page
 
+### Create Profile Page
+
+* Signing up as a user will also create a profile page.
+
+### Viewing Profile Page
+
+* As a logged in user, I want to be able to view my buzzes and personal information.
+
+### Updating Profile Page
+
+* As a logged in user, I want to be able to edit my user info by clicking an Edit button on the Profile Page.
+    * I can click "Edit" to make permanent changes to my personal information.
+      * So that I can update my user info as my life changes.
+
+
+## Likes 
+
+### Create Likes
 * As a logged in user, I want to be able to like a Buzz.
+    * I can click the like, or heart icon, to like a buzz.
+
+### Viewing Likes
+* As a logged in user, I want to be able to see whether or not I have liked a buzz.
+
+### Updating Likes
+* As a logged in user, I want to be able to update whether or not I like a buzz.
+    * I can click the like, or heart icon, to like a buzz.
+    * I can click the like, or heart icon, to unlike a buzz if it was previously liked.
+
+### Deleting Likes
 * As a logged in user, I want to be able to unlike, or remove, my like from a Buzz.
+    * I can click the like, or heart icon, to unlike a buzz if it was previously liked.
 
 ## Followers (Bonus)
 * As a logged in user, I want to be able to follow and unfollow users. 
+
+## Search Bar (Bonus)
+* As a logged in user, I want to be able to search for keywords that are contained in specific Buzzes. 
